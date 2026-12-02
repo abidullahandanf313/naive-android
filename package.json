@@ -1,0 +1,14 @@
+{
+  "name": "naive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local video downloader powered by yt-dlp and FFmpeg",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

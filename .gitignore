@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.vercel
+node_modules/
+history.json
+history.json.*
+downloads/
+ClipGrab/
+cookies*.txt
+*.log
+*.backup-*

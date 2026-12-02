@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "outputDirectory": "public",
+  "functions": {
+    "api/auth/[...path].js": {
+      "maxDuration": 30
+    },
+    "api/resolve.js": {
+      "maxDuration": 30
+    },
+    "api/upgrade-request.js": {
+      "maxDuration": 30
+    }
+  }
+}

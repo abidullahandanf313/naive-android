@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+!.env.example
+node_modules/
+history.json
+history.json.*
+downloads/
+ClipGrab/
+cookies*.txt
+*.log
+Dockerfile.backup-*
+.dockerignore.backup-*
+.gitignore.backup-*
