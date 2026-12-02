@@ -197,7 +197,7 @@ class _DownloaderScreenState extends State<DownloaderScreen>
   static const _events = EventChannel('com.naive/download-events');
   static const _builtInApiEndpoint = String.fromEnvironment(
     'NAIVE_API_URL',
-    defaultValue: '',
+    defaultValue: 'https://naive-android.vercel.app',
   );
 
   final _queryController = TextEditingController();

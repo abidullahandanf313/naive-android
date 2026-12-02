@@ -28,7 +28,7 @@ The repository includes Vercel Functions for TikTok resolution, account/authenti
 1. Import this repository into Vercel with the repository root as the project root. `vercel.json` serves `public/` and configures the API functions.
 2. Add the environment variables needed by the functions in Vercel Project Settings. Required for auth: `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `RESEND_API_KEY`, and `RESEND_FROM`. Required for TikTok: `TIKWM_API_KEY` (or `TIKWM_KEY`). Required for Premium upgrade requests: `UPGRADE_REQUEST_URL`. `SUPABASE_JWKS_URL` may be added for compatibility, but these functions do not currently read it. Keep all secret values in Vercel; do not put them in Flutter or source control.
 3. Apply `supabase/auth-codes.sql` to the Supabase project before using email signup or password reset. Premium redemption also requires the existing Premium schema/RPC setup.
-4. Deploy the site and API, then build Android with `flutter build apk --release --dart-define=NAIVE_API_URL=https://your-project.vercel.app`.
+4. The Android app defaults to `https://naive-android.vercel.app`. To use a different deployment, override it when building with `flutter build apk --release --dart-define=NAIVE_API_URL=https://your-project.vercel.app`.
 
 No Railway host is used as a fallback. Build with the deployed Vercel domain before using TikTok lookup, account, or upgrade-request APIs. The Vercel code does not host the old persistent `/api/download` job API; the native Android client uses local downloads for TikTok instead.
 
